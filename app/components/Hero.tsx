@@ -40,8 +40,8 @@ function Hero() {
           <div className="text-center p-5 py-5 w-full">
             <div className="mainHeader header-font pt-4 overflow-hidden">
               <h2
-                className={`font-bold text-slate-200 py-0 mb-6 header-font mx-auto ${
-                  isPhone ? "text-5xl mt-[-1rem]" : "text-[4vw] leading-tight"
+                className={`font-bold text-slate-200 py-0 mt-28 header-font mx-auto ${
+                  isPhone ? "text-5xl mt-[-1rem]" : "text-[6vw] leading-tight"
                 }`}
               >
                 Hi. I'm Jonas!{" "}
